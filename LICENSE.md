@@ -16,6 +16,8 @@ Du darfst den Zuse Z3 Simulator (im Folgenden „Simulator“) kostenlos
 - vollständig, unverändert und zusammen mit diesem Lizenztext oder einem Link darauf an andere weitergeben, wenn du dafür kein Geld verlangst,
 - mit eigenen Programmen und eigenen Klängen verwenden.
 
+Ein allgemeiner Eintritt, etwa für ein Museum oder eine Ausstellung, ist erlaubt, solange der Simulator selbst nichts extra kostet. Ein solcher Eintritt macht das Angebot nicht kostenpflichtig im Sinne von Abschnitt 2.
+
 ## 2. Was nicht erlaubt ist
 
 Ohne vorherige schriftliche Zustimmung (E-Mail genügt) darfst du den Simulator oder Teile davon nicht
